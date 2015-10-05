@@ -1,10 +1,10 @@
 This is a list of all hooked Win32 APIs organized by category.
 
-## __notification__
-* __process__
-* __anomaly__
-* __exception__
-* __missing__
+## \_\_notification\_\_
+* \_\_process\_\_
+* \_\_anomaly\_\_
+* \_\_exception\_\_
+* \_\_missing\_\_
 
 ## certificate
 * CertControlStore
